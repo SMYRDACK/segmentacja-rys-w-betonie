@@ -6,6 +6,8 @@ Projekt z przedmiotu *Przetwarzanie i analiza cyfrowych danych przestrzennych i 
 
 **Eksperyment:** 3 architektury × 2 konfiguracje = 6 treningów.
 
+**Prezentacja:** [prezentacja/Segmentacja_rys_w_betonie.pdf](prezentacja/Segmentacja_rys_w_betonie.pdf)
+
 ## Zbiór danych
 
 - **Źródło:** [Concrete Crack Conglomerate Dataset](https://data.lib.vt.edu/articles/dataset/Concrete_Crack_Conglomerate_Dataset/16625056), Virginia Tech, Bianchi E., Hebdon M. (2021), doi:10.7294/16625056.
@@ -98,5 +100,6 @@ python analiza_wg_zrodel.py
 | `wyniki/config.json`, `benchmark.txt`, `split.json`, `log.txt` | parametry, prognoza czasu, podział danych, pełny log |
 | `wyniki/runs/<model>__<konfiguracja>/` | metryki po epokach, wyniki końcowe i wyniki dla każdego obrazu testowego |
 | `wyniki/raport/` | tabele i wykresy do prezentacji |
+| `prezentacja/` | prezentacja wyników (PDF) |
 
 Checkpointy modeli (`*.pth`) i cache obrazów nie są w repozytorium: zajmują kilka GB i da się je odtworzyć skryptem.
