@@ -1,0 +1,59 @@
+{
+  "results": {
+    "unet": {
+      "s_per_train_img": 0.01686442643404007,
+      "s_per_val_img": 0.0012003469467163086,
+      "epoch_s": 135.673113489151,
+      "run_s": 3396.627784599304,
+      "peak_gpu_mem_gb": 1.3962912559509277,
+      "params_M": 24.436369
+    },
+    "fpn": {
+      "s_per_train_img": 0.01141001284122467,
+      "s_per_val_img": 0.001240241527557373,
+      "epoch_s": 92.6404197216034,
+      "run_s": 2320.969970860481,
+      "peak_gpu_mem_gb": 1.182682991027832,
+      "params_M": 23.155393
+    },
+    "deeplabv3plus": {
+      "s_per_train_img": 0.011520107587178549,
+      "s_per_val_img": 0.0010603785514831543,
+      "epoch_s": 93.1544799009959,
+      "run_s": 2333.1022392765685,
+      "peak_gpu_mem_gb": 1.1896677017211914,
+      "params_M": 22.437457
+    }
+  },
+  "total_s": 16101.399989472706,
+  "args": {
+    "data": "F:\\Studia\\Rok_4\\Przetwarzanie_analiza_danych_cyfrowych\\projekt4\\Conglomerate Concrete Crack Detection",
+    "out": "F:\\Studia\\Rok_4\\Przetwarzanie_analiza_danych_cyfrowych\\projekt4\\wyniki",
+    "archs": [
+      "unet",
+      "fpn",
+      "deeplabv3plus"
+    ],
+    "configs": [
+      "pretrained",
+      "scratch"
+    ],
+    "encoder": "resnet34",
+    "img_size": 256,
+    "epochs": 25,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "val_split": 0.2,
+    "subset": 1.0,
+    "seed": 42,
+    "tolerance": 2,
+    "num_workers": 0,
+    "cache_workers": 8,
+    "device": "auto",
+    "no_amp": false,
+    "benchmark": true,
+    "benchmark_images": 100,
+    "report_only": false
+  }
+}

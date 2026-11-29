@@ -1,0 +1,12 @@
+{
+  "img_size": 256,
+  "epochs": 25,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "val_split": 0.2,
+  "subset": 1.0,
+  "encoder": "resnet34",
+  "tolerance": 2
+}

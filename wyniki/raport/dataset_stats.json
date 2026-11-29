@@ -1,0 +1,30 @@
+{
+  "train": {
+    "n_images": 7919,
+    "images_without_crack": 1037,
+    "crack_pixel_fraction_mean_%": 3.008,
+    "crack_pixel_fraction_median_%": 1.753,
+    "original_sizes": {
+      "448x448": 7919
+    }
+  },
+  "val": {
+    "n_images": 1980,
+    "images_without_crack": 269,
+    "crack_pixel_fraction_mean_%": 3.003,
+    "crack_pixel_fraction_median_%": 1.72,
+    "original_sizes": {
+      "448x448": 1980
+    }
+  },
+  "test": {
+    "n_images": 1096,
+    "images_without_crack": 143,
+    "crack_pixel_fraction_mean_%": 3.07,
+    "crack_pixel_fraction_median_%": 1.724,
+    "original_sizes": {
+      "448x448": 1096
+    }
+  },
+  "working_resolution": 256
+}

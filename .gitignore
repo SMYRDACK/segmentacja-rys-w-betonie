@@ -1,0 +1,15 @@
+# Zbiór danych (pobierany osobno, ok. 11 tys. obrazów)
+Conglomerate Concrete Crack Detection/
+
+# Duże pliki robocze treningu: cache obrazów i checkpointy (kilka GB)
+wyniki/cache/
+wyniki/runs/**/*.pth
+*.pth
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

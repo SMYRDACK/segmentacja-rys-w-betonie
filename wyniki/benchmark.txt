@@ -1,0 +1,12 @@
+BENCHMARK CZASU TRENINGU (pomiar na małej próbce, ekstrapolacja na cały plan)
+urządzenie: cuda NVIDIA GeForce RTX 3070
+rozdzielczość 256px, batch 16, epoki 25, AMP True
+obrazy: train 7919, val 1980, test 1096
+
+architektura    ms/obraz tr         epoka     1 trening   VRAM GB
+U-Net                  16.9      2min 16s     56min 37s      1.40
+FPN                    11.4      1min 33s     38min 41s      1.18
+DeepLabV3+             11.5      1min 33s     38min 53s      1.19
+
+CAŁY PLAN (3 arch. x 2 konfig. = 6 treningów): ~4h 28min
+Jeśli za długo: zmniejsz --epochs, użyj --subset 0.5 albo --img-size 192 (wtedy nowy --out).

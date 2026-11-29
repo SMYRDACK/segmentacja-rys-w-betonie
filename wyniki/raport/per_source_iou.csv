@@ -1,0 +1,55 @@
+source,arch,config,n_images,n_cracked,median_width_px,iou,n_clean,false_alarm_images
+CrackTree200,unet,pretrained,20,20,1.01,0.4291,0,0
+Rissbilder,unet,pretrained,382,380,1.75,0.4339,2,0
+CFD,unet,pretrained,11,11,1.96,0.6011,0,0
+GAPs,unet,pretrained,50,50,2.42,0.4446,0,0
+Volker,unet,pretrained,99,99,3.38,0.5321,0,0
+DeepCrack,unet,pretrained,52,52,3.49,0.71,0,0
+Eugen Muller,unet,pretrained,5,5,5.5,0.4161,0,0
+CRACK500,unet,pretrained,336,336,9.89,0.6468,0,0
+beton bez rys,unet,pretrained,141,0,,,141,2
+CrackTree200,fpn,pretrained,20,20,1.01,0.2308,0,0
+Rissbilder,fpn,pretrained,382,380,1.75,0.4556,2,0
+CFD,fpn,pretrained,11,11,1.96,0.5543,0,0
+GAPs,fpn,pretrained,50,50,2.42,0.422,0,0
+Volker,fpn,pretrained,99,99,3.38,0.5916,0,0
+DeepCrack,fpn,pretrained,52,52,3.49,0.6925,0,0
+Eugen Muller,fpn,pretrained,5,5,5.5,0.5211,0,0
+CRACK500,fpn,pretrained,336,336,9.89,0.6487,0,0
+beton bez rys,fpn,pretrained,141,0,,,141,0
+CrackTree200,deeplabv3plus,pretrained,20,20,1.01,0.2421,0,0
+Rissbilder,deeplabv3plus,pretrained,382,380,1.75,0.4358,2,0
+CFD,deeplabv3plus,pretrained,11,11,1.96,0.5491,0,0
+GAPs,deeplabv3plus,pretrained,50,50,2.42,0.426,0,0
+Volker,deeplabv3plus,pretrained,99,99,3.38,0.564,0,0
+DeepCrack,deeplabv3plus,pretrained,52,52,3.49,0.6749,0,0
+Eugen Muller,deeplabv3plus,pretrained,5,5,5.5,0.4377,0,0
+CRACK500,deeplabv3plus,pretrained,336,336,9.89,0.6488,0,0
+beton bez rys,deeplabv3plus,pretrained,141,0,,,141,0
+CrackTree200,unet,scratch,20,20,1.01,0.3738,0,0
+Rissbilder,unet,scratch,382,380,1.75,0.4005,2,0
+CFD,unet,scratch,11,11,1.96,0.5571,0,0
+GAPs,unet,scratch,50,50,2.42,0.3808,0,0
+Volker,unet,scratch,99,99,3.38,0.5086,0,0
+DeepCrack,unet,scratch,52,52,3.49,0.6948,0,0
+Eugen Muller,unet,scratch,5,5,5.5,0.3856,0,0
+CRACK500,unet,scratch,336,336,9.89,0.6293,0,0
+beton bez rys,unet,scratch,141,0,,,141,18
+CrackTree200,fpn,scratch,20,20,1.01,0.2554,0,0
+Rissbilder,fpn,scratch,382,380,1.75,0.3889,2,1
+CFD,fpn,scratch,11,11,1.96,0.5316,0,0
+GAPs,fpn,scratch,50,50,2.42,0.3851,0,0
+Volker,fpn,scratch,99,99,3.38,0.5191,0,0
+DeepCrack,fpn,scratch,52,52,3.49,0.6653,0,0
+Eugen Muller,fpn,scratch,5,5,5.5,0.3543,0,0
+CRACK500,fpn,scratch,336,336,9.89,0.6317,0,0
+beton bez rys,fpn,scratch,141,0,,,141,8
+CrackTree200,deeplabv3plus,scratch,20,20,1.01,0.2516,0,0
+Rissbilder,deeplabv3plus,scratch,382,380,1.75,0.3833,2,0
+CFD,deeplabv3plus,scratch,11,11,1.96,0.517,0,0
+GAPs,deeplabv3plus,scratch,50,50,2.42,0.3353,0,0
+Volker,deeplabv3plus,scratch,99,99,3.38,0.5129,0,0
+DeepCrack,deeplabv3plus,scratch,52,52,3.49,0.6631,0,0
+Eugen Muller,deeplabv3plus,scratch,5,5,5.5,0.3468,0,0
+CRACK500,deeplabv3plus,scratch,336,336,9.89,0.6241,0,0
+beton bez rys,deeplabv3plus,scratch,141,0,,,141,15
